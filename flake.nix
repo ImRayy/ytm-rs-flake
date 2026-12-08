@@ -36,11 +36,11 @@
 
         ytm-rs = pkgs.stdenv.mkDerivation {
           pname = "ytm-rs";
-          version = "2.0.3";
+          version = "0.4.1";
 
           src = pkgs.fetchzip {
-            url = "https://github.com/grapedjuice/ytm-rs/releases/download/v2.0.3/ytm-rs-2.0.3-linux-x86_64.tar.gz";
-            hash = "sha256-iXpd51EGO6UcxuQjgNg9BiOn44L2UcSBK6ro13ikuKI=";
+            url = "https://github.com/grapedjuice/ytm-rs/releases/download/v0.4.1/ytm-rs-0.4.1-linux-x86_64.tar.gz";
+            hash = "sha256-IAqC5D2tXxs3bKcZm9HI6cST5OdaAN9y0omz0evd8/k=";
           };
 
           # The portable tarball ships no icon, so take it from the tagged source tree.
