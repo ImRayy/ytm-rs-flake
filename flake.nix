@@ -36,17 +36,17 @@
 
         ytm-rs = pkgs.stdenv.mkDerivation {
           pname = "ytm-rs";
-          version = "0.4.2";
+          version = "0.5.0";
 
           src = pkgs.fetchzip {
-            url = "https://github.com/grapedjuice/ytm-rs/releases/download/v0.4.2/ytm-rs-0.4.2-linux-x86_64.tar.gz";
-            hash = "sha256-ze6YO6eklarZQ8QshX95+KU9lBA4nalSLVMxH8Oflik=";
+            url = "https://github.com/grapedjuice/ytm-rs/releases/download/v0.5.0/aeri-portable-0.5.0-linux-x86_64.tar.gz";
+            hash = "sha256-f5jcoe7QVLsexr9YvAjASBCBgH8Pr8AydgexFpkUpnI=";
           };
 
           # The portable tarball ships no icon, so take it from the tagged source tree.
           icon = pkgs.fetchurl {
-            url = "https://raw.githubusercontent.com/grapedjuice/ytm-rs/v0.3.4/assets/icon/icon.png";
-            hash = "sha256-IRg7VRlROrU8/WPCQHPY8BbcCd6/xiFTEZ06EdXOJys=";
+            url = "https://raw.githubusercontent.com/grapedjuice/ytm-rs/v0.5.0/assets/icon/icon.png";
+            hash = "sha256-+xI/QxoU3o5pcgNfvnyBCjIhjcWi1vQpgMtHlg/mmwo=";
           };
 
           nativeBuildInputs = with pkgs; [
