@@ -83,7 +83,7 @@
               name = "ytm-rs";
               exec = "ytm-rs %U";
               icon = "ytm-rs";
-              desktopName = "YT Music";
+              desktopName = "Aeri";
               genericName = "Music Player";
               comment = "Native YouTube Music client";
               categories = [
@@ -102,7 +102,7 @@
           ];
 
           meta = with pkgs.lib; {
-            description = "Native YouTube Music client";
+            description = "Aeri (formerly ytm-rs), native YouTube Music client";
             homepage = "https://github.com/grapedjuice/ytm-rs";
             license = licenses.gpl3Only;
             platforms = ["x86_64-linux"];
